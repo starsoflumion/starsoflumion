@@ -17,7 +17,7 @@ this read me is temporary.
 <div align="center">
 
 <a href="https://starsoflumion.atabook.org" style="color: inherit;">꒰ 新book ꒱ ‎ ‎‎ ‎</a>
-<a href="https://starsoflumion.straw.page" style="color: inherit;"> ꒰  straw / sp‎ ꒱</a> <a href="https://https://guns.lol/lumi0n" style="color: inherit;">  ‎  ‎  ‎ ꒰ guns‎ ꒱</a>
+<a href="https://starsoflumion.straw.page" style="color: inherit;"> ꒰  straw / sp‎ ꒱</a> <a href="https://https://guns.lol/lumi0n" style="color: inherit;">  ‎  ‎  ‎ ꒰ guns‎ ꒱</a><a href="https://decomytree.io/t/6AaCjF?invite=6AaCjF" style="color: inherit;">  ‎  ‎ ‎ ꒰ deco my tree ! ꒱</a>
 <div align="left">
 
 
